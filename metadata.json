@@ -1,0 +1,5 @@
+{
+  "name": "Karaoke Mic Pro",
+  "description": "Turn your phone into a live microphone for karaoke. Works with background audio support (browser permitting).",
+  "requestFramePermissions": ["microphone"]
+}
